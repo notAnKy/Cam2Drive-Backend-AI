@@ -10,3 +10,7 @@ env/
 runs/
 weights/
 *.log
+*.pt
+yolov8_model/
+
+yolov8_model/*.pt
