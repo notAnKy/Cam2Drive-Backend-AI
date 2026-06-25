@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+results/
+uploads/
+
+.env
+.venv/
+venv/
+env/
+runs/
+weights/
+*.log
